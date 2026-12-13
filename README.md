@@ -77,6 +77,6 @@ This project is shared for educational and personal use.
 
 <div align="center">
 
-Made with HTML, CSS, and JavaScript
+
 
 </div>
